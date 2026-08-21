@@ -57,6 +57,7 @@ List of content:
 * [Mina Epoch Calculator](https://epoch.mina.tools) Calculate the best time for delegating Mina Tokens with the lowest epoch delay
 * [Mina Notifier Bot](https://t.me/MinaNotifierBot) Mina Notifier Bot notifies users about transactions and other events in the Mina blockchain
 * [Mina Offline Util](https://github.com/t4top/mina-offline-util/) A utility to sign Mina transactions offline. Useful for managing air-gapped cold wallets.
+* [MesaGuard](https://github.com/MartinOndejka/mesaguard) A local CLI and GitHub Action that inventories o1js 3 and Mesa migration changes.
 
 # Staking pools
 * [WeStake:Club⚡️](https://mina.westake.club) A staking pool with 2% fee
